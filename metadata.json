@@ -1,0 +1,6 @@
+{
+  "name": "AgroMind AI",
+  "description": "Intelligent Agriculture and Farm Intelligence Platform for African farmers, agronomists, and cooperatives.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
